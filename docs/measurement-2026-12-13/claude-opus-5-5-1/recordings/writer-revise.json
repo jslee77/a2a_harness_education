@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "CAQSjAsKEAgUGAI4AUIIdGhpbmtpbmcSDNAuXbndjjM8c8vo7BoMv0LgwgCXm0NKPJHsIjCbL7ET1fFqWCrVlP5mk/ZT9p9X47JL7uFTygaUE1hdse5MOANrzlLK/z1ovxMxhykqqQqc4CTDblSaqs9l4jCsCVrOvjFn07cUG90tkgke/TFpjWjcnpbQmN16qqvqTjLVZjA5esg+tFNbMSL0aCYL5xtO/QAT8QLjIn6JvFdK3FVJvChtsgUQ6GsoQ1uUCAKNIck1NKVbZAKiS1fi0BdDLUCbvs8zD4/b2ND3N35LPenJfC0xw+c28Ab90rQa2qRzaknuQt7bmTEIgyttKXMTO/KDd8EQ2xvNdqC0brszLNaajo3h1SjpTk8bzWFgTBGSRhIZ0xmBy4yHOgOKJE19WBiu1ONUFRQjqCDP9xdQLqT3vs8+SRGGridWlTyPJbnWbekjYT0TTwG8L0iEvoddq4/K+vvJLaxMgvBNnE9UC1Eh1qFeXunS4EVFFNY/HaHSeotilHrmnbL5FWA7M1EegbfyEBIlMoHgQqCbv8kFg7uNeAK0YjOqiEeScLL/+7Y35wHdUzvf4h7NqAK0ZopWNqjqg+CZEz4aTPyoe6YRNzECC0qwukltf+WpJvR4Jl0L22zgN4eEI3k1YDXYRcFPS+nyPNz4LTInklkGYTJtZx3uHgd1QAwm2JtY0U83+0nbluZ44Fd8bcr8kowGqxwxcxZSq9HECKVGK9XsxGqUMNkNXFQBg7lhUGUz/S9Z5GcLrG0EnGxi6Bdix90Veen0NVq171vj31vjAjpY2RIWYmSbUVJ+A0C6BHeREZkd5no5MNvLCUJOu69BzSVVWLn0ye0dWyoSEkVlYplyBkBI5ijTZahWtBUK97C0eO3bglcMDARyNqXPCCCCZMLJzHPXIbThdWi+6TPT+4ApJup74TBtsWtUBh/nKJzVogtZdG7USeao2Z10M5s6wRT/kD0rEM96KwjVEe4s/YHePBstABP7yGsPGv/Vs3aOu2OzEU1B4Uox4PiZo26795Vn3J/oONqhIcBZNQl86Ipy6aNpnpFZcm4AEpCLSAYp+G0ng4wdcNY6CagmrLapyaBKIRADl5IJxIlfy24hUNM3ZhP5LCz43vJFg5Lo7sdLGnIPsil0wbsQ0ISLbBASA1umao4Us1wgu5CkCBoxoo7Y3sEHc3sdfYwSQzOwf64YTVl9CjBiVTtM01Gw1SScQYlw8F3FfMRz9l03hfZpMqQckcYPO2gBYRpXTj56cryrQpk1zFCkrVmXwIKfzrkUpbEN0z8Eg0ZZJoVhkmRiJt3m5+Xr5nhEAorEm7ZuXS9rrJRS1M4I2zfG3kq3aLGb+Cr0VVWbWkgSFctQJyR0YG8oqTdE0ccSdxbKspi3WdW9dAKA1jyE/g+gqMFYVijgRbK4y1tEn/XBZzhWNmd4pk5+edqWMTh5PVodBEtXbsVerOc9i5YtGNtPZg2QmJOHT0Ouv0RZtxOsxgfOIaHxXqvNps6+Jui/DNY+yExS6Dt4vYnQQ4374Kc0NAcfLATmj2F0rwS71K6MxfhAwD+f+vefcim4PfThkwlLBZpUyANye7fIeB7ty0z3UCtZ8rYNmXcRWYxoyPAPScUkZt0QSvgGGDHSrPU+6BIwlHfOoB4H6rqgDMMgQ98pljMVnNqN5vrMRHfBArJjrcxjisKa3fcbJztcDRRXZNrI3yRmIE7oaOlK8Oy1+cLamAKjyYLThcHeSJTn84yEWRSARQYksDdAqx1mMsKpzEKJWWVBJgKL5tHbrke+DPeR6mc0kQtndeUVCtmA0pMWGm6CAMVMqFaqNM22tEg0xJ8cO742QrFRozMh1+ARIBzRxddGKjXu0JdQOC3s6c9dkWZVMFm8RiCgGAE=",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "재택근무 주 2일→3일 확대 검토 보고서\n\n결론: 응답률 요건(70% 이상)은 충족했으나 희망자가 적고 비용 절감의 전제가 확인되지 않았으므로, 시범 운영 착수 여부를 먼저 결정할 것을 제안합니다.\n\n- 근거: 설문 응답률 72.5%(120명 중 87명)로 응답률 요건인 70% 이상 충족 [출처: survey.csv, hr-policy.md]\n- 근거: 회의록의 응답률 87%는 원본 집계 72.5%와 다름 [출처: minutes-2026-11.md, survey.csv]\n- 근거: 월 비용 5,510만원→5,080만원으로 430만원 절감 [출처: cost.csv]\n- 근거: 개발팀장은 채용 경쟁력을 위해 주 3일 필요 의견 [출처: minutes-2026-11.md]\n- 근거: 라마바물산은 주 3일 전환 후 자발적 퇴사 월 평균 4명→3명 [출처: remote-work-cases.md]\n- 반대·위험: 주 3일 이상 희망자는 31명으로 응답자의 약 35.6% [출처: survey.csv]\n- 반대·위험: 임차료 절감 700만원은 층 일부 반납이 전제이며, 반납 가능 여부는 미확인 [출처: cost.csv]\n- 반대·위험: 영업팀은 거래처 방문 부담, 생산관리팀은 현장 담당자 제외에 따른 형평성 불만 [출처: minutes-2026-11.md]\n- 반대·위험: 라마바물산 신입 교육 8주→10주, 사아자테크는 협업 지연으로 4개월 만에 주 2일 복귀 [출처: remote-work-cases.md]\n- 결정 필요: 3개월 시범 운영 착수 여부(최종 결재는 대표이사) [출처: hr-policy.md]\n- 결정 필요: 층 반납 가능 여부와 부서별 희망 분포의 추가 확인 지시\n- 결정 필요: 현장 담당자 형평성 보완책 검토 여부",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2947
+        },
+        "cache_creation_input_tokens": 2947,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2947
+            },
+            "cache_creation_input_tokens": 2947,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 1070,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 1070,
+        "output_tokens_details": {
+          "thinking_tokens": 309
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

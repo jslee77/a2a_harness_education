@@ -1,0 +1,193 @@
+<slide part="3" kind="cover" min="0.5">
+  <h2>A2A</h2>
+  <p>속을 몰라도 같이 일하는 법</p>
+  <notes>[30초] Agent2Agent의 줄임말입니다. 에이전트끼리 일을 맡기는 약속입니다.</notes>
+</slide>
+
+<slide part="3" kind="paper" min="1.5" title="한 사람에게 다 시키면">
+  <div class="flowline">
+    <span>조사도 내가</span><span>작성도 내가</span><span class="red">검수도 내가</span>
+  </div>
+  <p class="point">자기가 쓴 글의 오타는 <em>자기 눈에 안 보입니다.</em></p>
+  <notes>
+  [1분 30초]
+  - 질문: "본인이 쓴 보고서를 본인이 최종 검토해서 사고 난 적 있으신 분?"
+  - AI도 비슷합니다. 자기가 쓴 글을 평가하라고 하면 후하게 주는 경향이 있습니다. Anthropic도 오래 걸리는 작업의 실험에서 만드는 역할과 평가하는 역할을 나눴습니다.
+  - 그래서 역할을 나눕니다. 나누면 서로 일을 주고받는 방법이 필요합니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="1.5" title="명함: 처음 만나도 일을 맡긴다">
+  <div class="two">
+    <div class="bizcard">
+      <p class="co">가나다상사</p>
+      <p class="nm">리서처</p>
+      <p>사내 문서를 찾아 읽고 사실과 출처를 정리합니다.</p>
+      <p class="sm">잘하는 일 &nbsp; 사내 자료 조사<br>연락처 &nbsp; 127.0.0.1:8101</p>
+    </div>
+    {{code: lab/steps/answers/team/cards.py#3-1}}
+  </div>
+  <p class="point">어떤 에이전트든 <em>같은 자리</em>에 명함을 둡니다 <code>/.well-known/agent-card.json</code></p>
+  <notes>
+  [1분 30초]
+  - A2A에서는 Agent Card라고 부릅니다. 오른쪽이 실습 3-1에서 쓸 코드입니다.
+  - 명함을 보는 쪽은 사람일 수도, 다른 에이전트일 수도 있습니다. 하는 일을 구체적으로 적어야 일이 옵니다.
+  - 명함은 자기소개일 뿐 보증이 아닙니다. 회사 밖 에이전트의 명함을 그대로 믿지 않습니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="2.5" title="협조전은 이렇게 오갑니다">
+  {{fig: memo}}
+  <notes>
+  [2분 30초] 클릭 5번.
+  1) 팀장이 명함을 확인합니다.
+  2) 협조전을 보냅니다. 바로 접수번호가 나옵니다. (Task, SUBMITTED)
+  3) 리서처가 일합니다. 진행 상황을 알려 줍니다. (WORKING)
+  4) 결과물이 첨부로 돌아옵니다. (Artifact)
+  5) 완료. (COMPLETED)
+  - 회사 전자결재와 똑같습니다. 접수번호가 있으니 "그거 어떻게 됐어요?"라고 물을 수 있습니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="1" title="어디서 멈췄는지 안다">
+  <table class="states">
+    <tr><th><code>SUBMITTED</code></th><td>접수됨</td></tr>
+    <tr><th><code>WORKING</code></th><td>처리 중</td></tr>
+    <tr><th><code>INPUT_REQUIRED</code></th><td>"이 부분을 더 알려 주세요"</td></tr>
+    <tr><th><code>COMPLETED</code></th><td>결과물과 함께 끝</td></tr>
+    <tr><th><code>FAILED</code></th><td>이유를 적어 돌려보냄</td></tr>
+  </table>
+  <notes>
+  [1분]
+  - 실습에서는 INPUT_REQUIRED만 빼고 모두 보게 됩니다. 실습 3-2에서 일부러 FAILED를 먼저 봅니다.
+  - 규격에는 취소, 거절, 인증 필요 상태도 있습니다. 묻는 사람이 있으면 알려 줍니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="2" title="MCP일까, A2A일까">
+  <table class="versus">
+    <tr><th></th><th>MCP</th><th>A2A</th></tr>
+    <tr><th>상대는</th><td>도구, 자료</td><td>다른 에이전트</td></tr>
+    <tr><th>시키는 법</th><td>"이 표를 세어 줘"</td><td>"조사해서 정리해 줘"</td></tr>
+    <tr><th>돌아오는 것</th><td>정해진 값</td><td>스스로 판단한 결과물</td></tr>
+    <tr><th>회사에서는</th><td>시스템을 쓴다</td><td>동료에게 부탁한다</td></tr>
+  </table>
+  <p class="point">둘 중 하나가 아니라 <em>함께 씁니다.</em></p>
+  <notes>
+  [2분]
+  - 가르는 기준: 시키는 대로만 하면 도구, 알아서 판단해야 하면 동료.
+  - 우리 팀에서 팀장과 리서처 사이는 A2A, 리서처와 문서 서버 사이는 MCP입니다.
+  - 경계가 늘 깔끔하지는 않습니다. 작은 에이전트를 MCP 도구로 감싸 쓰기도 합니다. 공식 문서도 둘을 함께 쓰라고 안내합니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="2" title="손을 들어 주세요">
+  <ol class="quiz">
+    <li>환율 조회하기 <b class="fragment">MCP</b></li>
+    <li>번역팀 에이전트에게 계약서 번역 맡기기 <b class="fragment">A2A</b></li>
+    <li>사내 달력에서 빈 회의실 찾기 <b class="fragment">MCP</b></li>
+    <li>협력사 에이전트와 납기 조율하기 <b class="fragment">A2A</b></li>
+  </ol>
+  <notes>
+  [2분] 클릭 4번. 왼손 MCP, 오른손 A2A로 투표합니다.
+  - 3번에서 갈립니다. 빈 시간을 조회만 하면 MCP입니다. "참석자 사정을 물어 가며 조율해 줘"라면 A2A에 가깝습니다.
+  - 정답보다 이유를 듣는 시간입니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="paper" min="1" title="속이 달라도 약속만 같으면">
+  <div class="swap">
+    <div class="who">팀장</div>
+    <div class="arrow">협조전</div>
+    <div class="choices"><div><b>검수자</b><span>AI 모델이 원본과 대조</span><code>:8103</code></div><div><b>규칙 검수자</b><span>모델 없이 정해진 규칙만</span><code>:8203</code></div></div>
+  </div>
+  <p class="point">팀장은 <em>누가 바뀌었는지 모릅니다.</em></p>
+  <notes>
+  [1분] 실습 4-4의 예고입니다.
+  - 외주 업체를 바꿔도 발주서 양식은 그대로인 것과 같습니다.
+  - 덕분에 어떤 언어로 만들었는지, 어떤 회사의 모델인지 상관없이 섞어 쓸 수 있습니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="lab" min="6" title="실습 3. 리서처를 독립 부서로" lab="3-0 3-1">
+  <div class="two">
+    <div class="steps">
+      <p><b>3-0</b>새 터미널 창에서 <code>uv run lab up</code></p>
+      <p><b>3-1</b>명함 채우기 <code>team/cards.py</code></p>
+      <p><b>볼 것</b>브라우저에서 "이름 없음"이 "리서처"로</p>
+    </div>
+    {{shot: 3-1 head 10}}
+  </div>
+  <notes>
+  [6분] 3-0이 2분, 3-1이 4분.
+  - 창이 두 개가 되는 순간 헷갈리는 사람이 많습니다. "둘째 창은 켜 두기만, 명령은 첫째 창에"라고 두 번 말합니다.
+  - 저장하면 팀이 저절로 다시 켜집니다. 3초쯤 기다렸다가 새로 고칩니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="lab" min="6" title="접수창구를 열고 보내기" lab="3-2 3-3">
+  <div class="two wide-right">
+    <div class="steps">
+      <p><b>3-2</b>네 줄 채우기 <code>team/executor.py</code></p>
+      <p><b>3-3</b>협조전 보내기 <code>uv run lab send researcher</code></p>
+      <p><b>볼 것</b>접수, 처리 중, 첨부, 완료</p>
+    </div>
+    {{code: lab/steps/answers/team/executor.py#3-2}}
+  </div>
+  <notes>
+  [6분] 3-2가 4분, 3-3이 2분.
+  - 채우기 전에 먼저 보내 보게 합니다. FAILED를 본 다음 네 줄을 채우면 무엇이 달라졌는지 분명합니다.
+  - 네 줄이 앞에서 본 그림의 네 순간과 하나씩 짝지어집니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="lab" min="7" title="실습 4. 세 명이 한 팀으로" lab="4-1 4-2">
+  <div class="two">
+    <div class="steps">
+      <p><b>4-1</b>관제판 열기 <code>127.0.0.1:8000</code></p>
+      <p><b>4-2</b>세 줄 채우기 <code>team/lead.py</code></p>
+      <p><b>실행</b><code>uv run lab run</code> 1분쯤 걸립니다</p>
+    </div>
+    <figure class="photo"><img src="{{img: board.jpg}}" alt="관제판: 팀장, 리서처, 작성자, 검수자 사이에 협조전이 오가는 화면"></figure>
+  </div>
+  <notes>
+  [7분] 4-1이 2분, 4-2가 5분. 오늘의 절정입니다.
+  - 첫 보고서가 나온 사람이 생기면 박수를 유도합니다.
+  - 기다리는 1분 동안 관제판을 보게 합니다.
+  - 여러 명이 한꺼번에 실행하면 "요청이 몰려 있습니다"가 나올 수 있습니다. 줄별로 10초씩 나눠 시작하게 합니다.
+  </notes>
+</slide>
+
+<slide part="3" kind="lab" min="7" title="되짚어 보고, 바꿔 끼우기" lab="4-3 4-4">
+  <div class="two">
+    <div class="steps">
+      <p><b>4-3</b>작성자는 왜 문서를 안 열었을까?</p>
+      <p><b>4-4</b>주소만 바꾸기 <code>8103 → 8203</code> <code>team.toml</code></p>
+      <p><b>볼 것</b>같은 보고서, <em>다른 판정</em></p>
+    </div>
+    <div class="terms">
+      <div class="term"><p>AI 검수자 (8103)</p><pre><i>{{text: handbook/captures/4-2.txt#검수: 반려}}</i>
+{{text: handbook/captures/4-2.txt#첫 번째 항목의}}
+{{text: handbook/captures/4-2.txt#상태: 저장 완료}}
+<i>{{text: handbook/captures/4-2.txt#검수에서 반려된}}</i></pre></div>
+      <div class="term"><p>규칙 검수자 (8203)</p><pre><b>{{text: handbook/captures/4-4.txt#검수: 승인}}</b></pre></div>
+    </div>
+  </div>
+  <notes>
+  [7분] 4-3이 3분, 4-4가 4분.
+  - 4-3은 옆 사람과 답을 맞춰 보게 합니다.
+  - 오른쪽은 녹화된 응답입니다. 실제 모델에서는 판정이 다를 수 있습니다. 규칙 검수자는 출처 표시가 있는지만 보고, 출처가 맞는 문서인지는 못 봅니다.
+  - 위 화면의 마지막 두 줄을 짚습니다. "반려됐는데 저장 완료? 이상하지 않나요?" 4부로 가는 다리입니다.
+  - 4-4가 끝나면 8103으로 되돌렸는지 확인합니다.
+  - 줄일 때: 4-4를 강사 시연으로(약 3분 절약).
+  </notes>
+</slide>
+
+<slide part="3" kind="stamp" min="1">
+  <p class="line">명함을 보고 협조전을 보내면<br><em>속을 몰라도</em> 같이 일합니다.</p>
+  <notes>
+  [1분]
+  - 정리: 도구가 필요하면 MCP, 일을 맡길 동료가 필요하면 A2A.
+  - "그런데 이 보고서, 믿고 사장님께 올리시겠습니까?" 하고 4부로 넘어갑니다.
+  </notes>
+</slide>

@@ -1,0 +1,14 @@
+# 비밀 키
+.env
+
+# 참고한 자료는 다른 사람의 저작물이라 올리지 않는다
+/reference/
+
+# 실행하면 생기는 것
+.venv/
+output/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store

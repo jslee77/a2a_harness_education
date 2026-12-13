@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "CAQSzAYKEAgUGAI4AUIIdGhpbmtpbmcSDM2Hw4AWWHHtSXuAyRoM3ObOCnM7rg/vF4YUIjBMnOIZZpXN28MASWHZGGiqnv83Hk7laNFj/PCAyxcEKcCXX6leFa8NEQBdb2Tvyvkq6QXCIWg2dPqKGnO3rpjHRtNKb+kFGhBTiaowthltYfHnkfEFdAK49COtCRpDZH6OQJx8dKUxQo+R4nv/d1QkU1y8HkvHTkV1XDkihIhx2dSY2zRv/kYO5+HygWup/efoBliTkuBPWHFOTd4ojCqzPs+TjXVVbKhy/wj3DGZsHNaVh7qZSJMHCZiprJVvnsnnsNA6Vs4h07sWwOVzBWAJ9bJIix8+5Lt8QLdJmVER6MTjLXfBZJeXuycFQVuqcSRXC0L68cQMCkLcngJr8sT/gCQJzGPxWDf2nD6H6tg3Wl4HJzZfyb7khCDweFmdXKCb+Muvc1pogKPC/2Uev/aMIzTPnv9uIXh0nUUhOrZ3ZYtsQhIbugqxkBp3mQ1pyRNLfE2pm4zT9RQPvefsJbhpWz9cLOgwaZkUE/Wk5+R+SNxYYwP3dI6zWmYoNU1Ph+3R/kyKPPqR57+95ISm03Xrzkus12nseJiXgcfUTf2zFISPt9nhxXGH3UyGwMnn7byVfA+TvkSYBnHTC1fEZhIOT2xsPTGNQmXjywaFvPeB9xCUbCcd4/ugSX31ygCXa/YV71Skgk3O+uxGEqyDgTbcyms2AiMq8VMQhAqAWzVlNktuzvDnrdR+MabhIISkrbQzag6Z590t/u4nn/4iDd62z80zRjihs9vUC463+RyetJXdR/gQFKVsIr2KN4yH1nhTlKsCtxSlIc/xCAcYlIs6OpkRDssj70nqH+EAg4HqECsnmVmqQDId1yLreseWuKXEsllRgYyMAdb3R3+sLQELzslHCf/vxy+JC50O159ndFScTYIzCJIF3rPnsMPqhL7j06Ye20HMQbMyA2LqiZPiu8PPe4roCa7dUaCVPAoQV87IXVkf+K34rjTsYHSBaC9u5tPlHpOoZiUpvruNUQuX6K2JeJy5HiczZkU3sQf4z2Zff6q/UBEfemNsUrKO4MigK7pTvO1qYiz/9LNhX8gAeWQHha4ZPWddDm3SGAE=",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "재택근무 주 3일 확대 검토 보고서\n\n결론: 응답률 요건은 충족했으나 지지가 낮고 비용 전제가 확인되지 않아, 보완 확인 뒤 시범 운영 여부를 정할 것을 제안합니다.\n\n- [근거] 응답률 72.5%(120명 중 87명)로 요건 70%를 넘음 [출처: hr-policy.md, survey.csv]\n- [근거] 월 비용이 5,510만원에서 5,080만원으로 430만원 줄어듦 [출처: cost.csv]\n- [근거] 라마바물산은 확대 뒤 자발적 퇴사가 월 4명에서 3명으로 줄었음 [출처: remote-work-cases.md]\n- [근거] 개발팀장은 채용 경쟁력을 위해 주 3일이 필요하다고 함 [출처: minutes-2026-11.md]\n- [반대·위험] 주 3일 이상 희망자는 31명, 전체의 25.8%뿐임 [출처: survey.csv]\n- [반대·위험] 절감액은 층 일부 반납이 전제이나, 건물주와 협의했는지 확인하지 못함\n- [반대·위험] 사아자테크는 4개월 만에 협업 지연으로 주 2일로 되돌렸음 [출처: remote-work-cases.md]\n- [반대·위험] 영업팀은 거래처 방문 부담을, 생산관리팀은 현장 담당자 형평성 불만을 제기함\n- [반대·위험] 회의록의 응답률 87%는 응답자 수를 잘못 적은 것임 [출처: minutes-2026-11.md, survey.csv]\n- [결정 필요] 3개월 시범 운영 착수 여부(대표이사 결재) [출처: hr-policy.md]\n- [결정 필요] 시범 운영 전 건물주 협의, 대상 인원, 부서별 응답 자료 확보 여부",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2697
+        },
+        "cache_creation_input_tokens": 2697,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2697
+            },
+            "cache_creation_input_tokens": 2697,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 782,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 782,
+        "output_tokens_details": {
+          "thinking_tokens": 98
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

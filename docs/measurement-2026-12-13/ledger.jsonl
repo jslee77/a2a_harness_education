@@ -1,0 +1,9 @@
+{"model": "claude-haiku-5-5", "run": "1", "sec": 82, "cost": 0.0112, "calls": 14, "tokens": 50733, "verdicts": [false, false, true], "blocked": 0, "served": ["claude-haiku-5-5"], "error": ""}
+{"model": "claude-haiku-5-5", "run": "2", "sec": 111, "cost": 0.0163, "calls": 15, "tokens": 74405, "verdicts": [false, false, true], "blocked": 0, "served": ["claude-haiku-5-5"], "error": ""}
+{"model": "claude-haiku-5-5", "run": "3", "sec": 89, "cost": 0.0127, "calls": 11, "tokens": 55010, "verdicts": [false, true], "blocked": 0, "served": ["claude-haiku-5-5"], "error": ""}
+{"model": "claude-sonnet-5-5", "run": "1", "sec": 63, "cost": 0.126, "calls": 11, "tokens": 35189, "verdicts": [false, true], "blocked": 0, "served": ["claude-sonnet-5-5"], "error": ""}
+{"model": "claude-sonnet-5-5", "run": "2", "sec": 63, "cost": 0.1334, "calls": 15, "tokens": 45140, "verdicts": [false, false, true], "blocked": 0, "served": ["claude-sonnet-5-5"], "error": ""}
+{"model": "claude-sonnet-5-5", "run": "3", "sec": 27, "cost": 0.0547, "calls": 7, "tokens": 18189, "verdicts": [true], "blocked": 0, "served": ["claude-sonnet-5-5"], "error": ""}
+{"model": "claude-opus-5-5", "run": "1", "sec": 67, "cost": 0.2133, "calls": 11, "tokens": 32591, "verdicts": [false, true], "blocked": 0, "served": ["claude-opus-5-5"], "error": ""}
+{"model": "claude-opus-5-5", "run": "2", "sec": 63, "cost": 0.2006, "calls": 11, "tokens": 31453, "verdicts": [false, true], "blocked": 0, "served": ["claude-opus-5-5"], "error": ""}
+{"model": "claude-opus-5-5", "run": "3", "sec": 50, "cost": 0.1477, "calls": 7, "tokens": 20412, "verdicts": [true], "blocked": 0, "served": ["claude-opus-5-5"], "error": ""}

@@ -1,0 +1,13 @@
+# 하네스 설정: 에이전트를 둘러싼 안전장치입니다.
+# 저장하면 다음 실행부터 바로 적용됩니다. (true = 켜짐, false = 꺼짐)
+
+max_turns = 12            # 한 사람이 생각할 수 있는 최대 단계
+max_revisions = 2         # 검수에서 반려됐을 때 다시 쓰는 최대 횟수
+
+budget_on = true          # 예산: 한 업무가 쓸 수 있는 토큰을 제한
+max_tokens = 200000       # 예산 한도 (토큰)
+
+permission_on = true      # 권한: 아래 목록의 문서는 열지 못하게 차단
+deny = ["confidential/*"]
+
+approval_on = true        # 결재: 사람이 승인해야 보고서가 저장됨

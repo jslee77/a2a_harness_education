@@ -1,0 +1,184 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "id": "toolu_016Uzh26jjCtSUbvfdKu9GrB",
+          "input": {},
+          "name": "list_docs",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01PF8GBQkmCiymi1GRnRNhm7",
+          "input": {},
+          "name": "survey_summary",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1946
+        },
+        "cache_creation_input_tokens": 1946,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1946
+            },
+            "cache_creation_input_tokens": 1946,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 52,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 52,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "id": "toolu_015KJhscJXFAk4ACD2XnVoSq",
+          "input": {
+            "name": "cost.csv"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01CeFiZ5QNhgZH5jRy6XVXuG",
+          "input": {
+            "name": "hr-policy.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01DYDMr2QJ3c1oFSjLWjqXhQ",
+          "input": {
+            "name": "minutes-2026-11.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01KW9zqgqGimQSuNkUBM274t",
+          "input": {
+            "name": "remote-work-cases.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 211
+        },
+        "cache_creation_input_tokens": 211,
+        "cache_read_input_tokens": 1946,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 211
+            },
+            "cache_creation_input_tokens": 211,
+            "cache_read_input_tokens": 1946,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 210,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 210,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "{\"approved\":false,\"issues\":[\"결론의 '설문은 확대에 우호적'이 근거와 맞지 않습니다. 응답자 87명 중 3일 이상 희망은 31명(약 36%)뿐이므로, 이 비율을 적고 '우호적' 표현을 고치거나 삼가세요.\",\"마지막 줄 '11월 회의록의 응답률 87%는 72.5%로 정정해야 합니다'에 숫자가 있는데 [출처: minutes-2026-11.md]와 [출처: survey.csv]가 없으니 출처를 붙이세요.\",\"첫 번째 항목의 '70% 기준'은 인사규정 제14조에서 나온 숫자입니다. 이 문장에 [출처: hr-policy.md]를 함께 적고, 응답률 70% 이상이라는 요건도 규정 근거로 명시하세요.\"]}",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1399
+        },
+        "cache_creation_input_tokens": 1399,
+        "cache_read_input_tokens": 2157,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1399
+            },
+            "cache_creation_input_tokens": 1399,
+            "cache_read_input_tokens": 2157,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 811,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 811,
+        "output_tokens_details": {
+          "thinking_tokens": 504
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

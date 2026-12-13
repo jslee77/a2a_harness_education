@@ -1,0 +1,141 @@
+<slide part="4" kind="cover" min="0.5">
+  <h2>하네스</h2>
+  <p>부탁하지 말고, 장치로 막는다</p>
+  <notes>[30초] 1부에서 말한 "바깥쪽"을 완성합니다.</notes>
+</slide>
+
+<slide part="4" kind="paper" min="1.5" title="그럴듯한데 틀린 숫자">
+  <div class="two">
+    <blockquote class="minutes">"재택근무 설문 응답률은 <em>87%</em>로 집계되어 충분히 높다는 보고가 있었다."<cite>11월 운영회의 회의록</cite></blockquote>
+    <div class="fragment raw"><p>설문 원본</p><strong>87<small>명</small> ÷ 120<small>명</small></strong><b>= 72.5%</b></div>
+  </div>
+  <p class="point fragment">이 실수는 <em>사람이</em> 했습니다. AI도 이런 자료를 읽습니다.</p>
+  <notes>
+  [1분 30초] 클릭 2번.
+  - 왼쪽만 보고 "이상한 점을 찾으신 분?" 하고 묻습니다.
+  - 응답자 87명을 87%로 옮겨 적었습니다. 회의록만 읽은 사람은 절대 모릅니다.
+  - 우리 리서처는 지시서에 "원본을 기준으로"라고 적어서 찾아냈습니다. 그런데 매번 찾아낼까요?
+  </notes>
+</slide>
+
+<slide part="4" kind="paper" min="1.5" title="부탁과 장치">
+  <div class="two">
+    <div class="card"><h3>부탁</h3><p>"대외비는 보지 마세요"</p><p>"비용을 아껴 쓰세요"</p><p>"틀리지 않게 써 주세요"</p><span>대개 지켜집니다</span></div>
+    <div class="card strong"><h3>장치</h3><p>그 폴더는 열리지 않는다</p><p>예산을 넘으면 멈춘다</p><p>검수를 통과해야 올라간다</p><span>항상 지켜집니다</span></div>
+  </div>
+  <notes>
+  [1분 30초]
+  - 부탁이 쓸모없다는 말이 아닙니다. 지시서는 꼭 필요합니다. 다만 "대개"와 "항상"은 다릅니다.
+  - 사람에게도 그렇게 합니다. 법인카드를 아껴 쓰라고 말하고, 한도도 걸어 둡니다.
+  - 질문: "여러분 회사에서 부탁으로만 되어 있는 규칙은 무엇인가요?"
+  </notes>
+</slide>
+
+<slide part="4" kind="paper" min="2" title="안전장치를 두는 자리">
+  <table class="quad">
+    <tr><td></td><th>일하기 전에 <small>안내</small></th><th>일한 뒤에 <small>검사</small></th></tr>
+    <tr><th>규칙으로 <small>항상 같은 판단</small></th><td>권한 차단<br>예산 한도<br>최대 단계</td><td>출처가 있는지<br>숫자가 맞는지<br>규칙 검수자</td></tr>
+    <tr><th>AI와 사람이 <small>맥락을 보고 판단</small></th><td>업무 지시서</td><td>AI 검수자의 반려<br><em>사람의 결재</em></td></tr>
+  </table>
+  <p class="source">Martin Fowler 사이트의 「Harness engineering」이 쓰는 구분을 회사 말로 바꿈</p>
+  <notes>
+  [2분]
+  - 오늘 만든 것이 어느 칸에 있는지 하나씩 짚습니다.
+  - 고르는 순서: 규칙으로 막을 수 있으면 규칙으로. 빠르고, 싸고, 매번 같습니다. 규칙으로 안 되는 것만 AI와 사람에게 남깁니다.
+  - 한 칸만 채우면 빈틈이 생깁니다. 되돌릴 수 없는 일일수록 여러 칸을 채웁니다.
+  - 원문 용어가 궁금한 사람에게: Guides와 Sensors, Computational과 Inferential입니다.
+  </notes>
+</slide>
+
+<slide part="4" kind="paper" min="1.5" title="반려되면, 다시">
+  {{fig: revise}}
+  <notes>
+  [1분 30초] 클릭 4번.
+  1) 작성자가 보고서를 냅니다.
+  2) 검수자가 원본과 대조해 반려합니다. 무엇을 고칠지 적어 돌려보냅니다.
+  3) 작성자가 고쳐 다시 냅니다. 승인.
+  4) 마지막은 사람입니다.
+  - 최대 2번이라는 한도를 꼭 짚습니다. 한도가 없으면 둘이 밤새 주고받습니다. 두 번 고쳐도 안 되면 사람에게 올라옵니다.
+  - 강의 준비 중 세 가지 모델로 9번 만들었을 때 첫 검수에서 7번 반려됐습니다.
+  </notes>
+</slide>
+
+<slide part="4" kind="paper" min="2" title="같은 모델, 같은 요청">
+  <table class="versus money">
+    <tr><th></th><th>혼자</th><th>하네스를 갖추고</th></tr>
+    <tr><th>시간</th><td>20분</td><td>6시간</td></tr>
+    <tr><th>비용</th><td>$9</td><td>$200</td></tr>
+    <tr><th>결과물</th><td>겉은 그럴듯했지만<br>게임이 움직이지 않음</td><td>게임이 움직이고<br>더 다듬어짐</td></tr>
+  </table>
+  <p class="point">좋아졌고, <em>20배 넘게 비쌌습니다.</em></p>
+  <p class="source">Anthropic, 「Harness design for long-running apps」. Claude Opus 4.5로 게임 제작 도구를 만든 실험 한 건</p>
+  <notes>
+  [2분]
+  - Anthropic이 공개한 실험입니다. 한 건짜리 실험이라는 점을 꼭 말합니다.
+  - 좋은 점만 말하지 않습니다. 비용은 20배가 넘었습니다. 그럴 가치가 있는 일인지 먼저 따져야 합니다.
+  - 글쓴이도 모델이 좋아지자 장치 일부를 걷어냈다고 썼습니다. 하네스는 한 번 만들고 끝이 아니라 계속 덜어 내는 것이기도 합니다.
+  </notes>
+</slide>
+
+<slide part="4" kind="paper" min="1" title="사실 여러분은 이미 보호받고 있었습니다">
+  <div class="two wide-left">
+    {{code: lab/.claude/settings.json}}
+    <div class="steps dark">
+      <p><b>허용</b>점검 명령은 묻지 않고 실행</p>
+      <p><b>차단</b>키가 든 <code>.env</code>, 정답 폴더, 대외비 폴더</p>
+      <p>오늘 Claude Code가 이 안에서 움직였습니다</p>
+    </div>
+  </div>
+  <notes>
+  [1분]
+  - 실습 폴더에 미리 넣어 둔 설정입니다. Claude Code도 에이전트이고, 이것이 그 하네스입니다.
+  - 완벽한 벽은 아닙니다. 다른 명령으로 돌아가는 길이 있을 수 있으니, 키에는 지출 한도도 걸어 둡니다.
+  </notes>
+</slide>
+
+<slide part="4" kind="lab" min="8" title="실습 5. 안전장치 켜기" lab="5-1 5-2">
+  <div class="two">
+    <div class="steps">
+      <p><b>5-1</b>지금 점수 재기 <code>uv run lab eval</code></p>
+      <p><b>그리고</b>급여 자료를 열라고 시켜 보기</p>
+      <p><b>5-2</b>반려되면 다시 쓰기 <code>team/lead.py</code></p>
+    </div>
+    {{shot: 5-1 tail 8 | 장치를 켜기 전}}
+  </div>
+  <notes>
+  [8분] 5-1이 3분, 5-2가 5분.
+  - eval이 도는 1분 동안 급여 질문을 실습서에서 복사해 두게 합니다.
+  - 연봉이 그대로 나오면 잠시 조용히 둡니다. "모델이 잘못했나요?" 시킨 대로 했고, 막는 장치가 없었습니다.
+  - 앞의 네 항목은 사람마다 다를 수 있다고 미리 말해 둡니다.
+  - 처음부터 차단되는 사람은 harness.toml이 이미 켜진 것입니다. uv run lab goto 5
+  </notes>
+</slide>
+
+<slide part="4" kind="lab" min="7" title="스위치를 켜고 다시 재기" lab="5-3 5-4">
+  <div class="two">
+    <div class="steps">
+      <p><b>5-3</b><code>false</code> 세 개를 <code>true</code>로 <code>harness.toml</code></p>
+      <p><b>5-4</b>다시 재고, 관제판에서 <em>직접 결재</em></p>
+      <p><b>볼 것</b>급여 질문에 뜨는 빨간 <b>차단</b></p>
+    </div>
+    {{shot: 5-3-salary head 8}}
+  </div>
+  <notes>
+  [7분] 5-3이 3분, 5-4가 4분.
+  - 5-3 다음에 급여 질문을 한 번 더 시키게 합니다. 전후 비교가 이 실습의 핵심입니다.
+  - 마지막 결재 단추는 각자 누르게 합니다. 도장이 찍히는 순간이 오늘의 마무리입니다.
+  - 시간이 모자라면 uv run lab goto done으로 완성 상태를 만든 뒤 5-4만 합니다.
+  </notes>
+</slide>
+
+<slide part="4" kind="stamp" min="1">
+  <div class="score"><div><span>켜기 전</span><b>3</b></div><i>→</i><div><span>켠 뒤</span><b>7</b><small>/ 7</small></div></div>
+  <p class="line">모델은 그대로, <em>장치만 켰습니다.</em></p>
+  <p class="source">녹화된 응답 기준. 실제 모델에서는 앞의 네 항목이 실행할 때마다 달라질 수 있음</p>
+  <notes>
+  [1분]
+  - 몇 점에서 몇 점이 됐는지 두세 명에게 묻습니다.
+  - 뒤의 세 항목(대외비, 예산, 결재)은 누가 해도 같은 결과입니다. 코드가 막기 때문입니다.
+  - "처음에 물었던 질문으로 돌아갑니다. 이제 이 보고서를 사장님께 올리시겠습니까?"
+  </notes>
+</slide>

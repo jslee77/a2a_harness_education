@@ -1,0 +1,3 @@
+✔ 5-2 반려되면 다시 쓰기
+✘ 5-3 예산·권한·결재 켜기
+    아직 꺼져 있습니다: budget_on, permission_on, approval_on

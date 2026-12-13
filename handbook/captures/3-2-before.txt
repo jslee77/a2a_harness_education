@@ -1,0 +1,4 @@
+팀장 → researcher  협조전을 보냄
+  researcher  상태: SUBMITTED
+  researcher  상태: FAILED
+멈춤  researcher: 실습 3-2: 일을 시작하고, 결과물을 붙이고, 완료를 알리는 네 줄이 비어 있습니다.

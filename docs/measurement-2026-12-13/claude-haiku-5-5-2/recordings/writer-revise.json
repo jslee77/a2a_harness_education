@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-haiku-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "# 재택근무 주 3일 전환 검토 보고서\n\n**결론:** 응답률은 변경 기준 70%를 넘었지만 비용 절감 전제와 현장 형평성이 미확인이므로, 전면 전환 대신 3개월 시범 운영을 제안합니다. [출처: hr-policy.md]\n\n- 근거: 응답률은 72.5%(87/120)로 변경 기준 70%를 넘었습니다. [출처: survey.csv, hr-policy.md]\n- 근거: 주 3일 이상 희망자는 31명으로 응답자의 35.6%입니다. 개발 13/18명, 생산관리 0/24명으로 부서별 차이가 큽니다. [출처: survey.csv]\n- 근거: 월 비용은 5,510만 원에서 5,080만 원으로 430만 원(−7.8%) 줄어듭니다. 임차료 −700만 원과 공과금 −110만 원이 절감이며, 통신비·화상회의·보안 장비 증가는 합계 +380만 원입니다. [출처: cost.csv]\n- 반대 의견: 영업팀장은 거래처 방문 일정 때문에 주 3일이 부담된다고 밝혔습니다. [출처: minutes-2026-11.md]\n- 위험: 임차료 감소 700만 원은 층 일부 반납을 전제로 하며, 확정되지 않았습니다. [출처: cost.csv]\n- 위험: 현장 점검 담당자는 재택 대상에서 제외되어 형평성 불만이 있으며, 이들의 희망 일수는 확인되지 않았습니다. [출처: hr-policy.md, minutes-2026-11.md]\n- 위험: 가상 사례인 사아자테크는 주 3일을 4개월 운영한 뒤 협업 지연으로 주 2일로 되돌렸습니다. [출처: remote-work-cases.md]\n- 위험: 협업 지연, 채용 효과, 퇴사율 변화에 대한 사내 자료가 없습니다.\n- 참고: 회의록의 응답률 87%는 오기로 보여 원본 기준 72.5%를 적용했습니다. [출처: minutes-2026-11.md, survey.csv]\n- 결정 필요: 인사규정 제14조에 따라 3개월 시범 운영 후 대표이사가 결재하므로, 시범 운영안을 대표이사에게 상정할지 정해야 합니다. [출처: hr-policy.md]\n- 결정 필요: 현장 담당자 인원과 임차료 반납 확정 여부를 확인한 뒤 3개월 시범안을 확정해야 합니다. [출처: hr-policy.md]",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3676
+        },
+        "cache_creation_input_tokens": 3676,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 3676
+            },
+            "cache_creation_input_tokens": 3676,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 2814,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 2814,
+        "output_tokens_details": {
+          "thinking_tokens": 1874
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

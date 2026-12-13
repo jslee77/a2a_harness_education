@@ -1,0 +1,128 @@
+<slide part="2" kind="cover" min="0.5">
+  <h2>MCP</h2>
+  <p>AI 앱과 사내 시스템을 잇는 공용 콘센트</p>
+  <notes>[30초] MCP는 Model Context Protocol의 줄임말입니다. 이름보다 "공용 콘센트"로 기억하면 됩니다.</notes>
+</slide>
+
+<slide part="2" kind="paper" min="1" title="AI 앱을 바꿀 때마다">
+  <ul class="scene">
+    <li>챗봇에 설문 시스템을 연결했습니다. <b>2주</b></li>
+    <li>코딩 도구에도 연결해 달랍니다. <b>또 2주</b></li>
+    <li>리서처 에이전트도 필요하답니다. <b>또 2주</b></li>
+  </ul>
+  <p class="point">같은 시스템인데 <em>연결만 세 번째</em>입니다.</p>
+  <p class="source">기간은 설명을 위한 예시</p>
+  <notes>
+  [1분]
+  - 전자제품마다 콘센트 모양이 다르던 시절을 떠올리게 합니다.
+  - 2주는 지어낸 예시입니다. 실제 기간처럼 말하지 않습니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="paper" min="2" title="곱하기를 더하기로">
+  {{fig: plug}}
+  <notes>
+  [2분] 클릭 1번.
+  - 앱 3개, 시스템 4개를 따로 이으면 12개입니다. 선을 세어 보게 합니다.
+  - 클릭: 가운데에 규격을 두면 앱 3개와 시스템 4개, 모두 7개면 됩니다.
+  - 앱이 하나 늘면 왼쪽은 4개, 오른쪽은 1개가 늘어납니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="paper" min="1.5" title="콘센트에 꽂히는 도구">
+  <div class="two wide-left">
+    {{code: lab/steps/answers/team/docs_server.py#2-2}}
+    <div class="steps dark">
+      <p><b>이름</b><code>survey_summary</code></p>
+      <p><b>설명</b>모델이 읽고 언제 쓸지 정한다</p>
+      <p><b>하는 일</b>코드가 직접 센다</p>
+      <p><b>결과</b>출처까지 함께 돌려준다</p>
+    </div>
+  </div>
+  <notes>
+  [1분 30초]
+  - 코드를 한 줄씩 읽지 않습니다. 네 덩어리가 어디인지만 손으로 짚습니다.
+  - 설명 문장은 사람이 아니라 모델이 읽습니다. 신입에게 "이 프로그램은 이럴 때 써"라고 알려 주는 쪽지입니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="paper" min="2" title="세는 일은 누구에게?">
+  <div class="two">
+    <div class="measure"><p>설문 120줄을 모델이 직접 세면</p><strong>5번 중 5번</strong><span>정확 (87명)</span></div>
+    <div class="measure fragment"><p>1,200줄로 늘리면</p><strong>3번 중 2번</strong><span>정확 (890명)</span><span class="miss">한 번은 891명. 자신감은 똑같았습니다</span></div>
+  </div>
+  <p class="point fragment">틀린 답은 <em>틀려 보이지 않습니다.</em> 그래서 계산은 코드에 맡깁니다.</p>
+  <p class="source">Claude Sonnet 5.5로 직접 측정 (2026-12-13). 횟수가 적어 비율로 일반화할 수는 없음</p>
+  <notes>
+  [2분] 클릭 2번.
+  - 왼쪽을 보여 주고 묻습니다. "그럼 모델에게 세라고 해도 되겠네요?" 잠시 기다립니다.
+  - 클릭: 열 배로 늘리자 한 번은 한 명을 잘못 셌습니다. 문장만 봐서는 구별할 수 없었습니다.
+  - 코드는 매번 같은 답을 내고, 틀렸다면 어디가 틀렸는지 찾을 수 있습니다.
+  - "모델은 계산을 못한다"고 말하지 않습니다. 잘합니다. 확인할 수 없다는 것이 문제입니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="paper" min="1" title="꽂는다는 것은 문을 여는 것">
+  <ul class="checks">
+    <li><b>누가 만든 서버인가</b> 모르는 콘센트에는 꽂지 않습니다</li>
+    <li><b>읽기만 하는가, 바꾸기도 하는가</b> 처음에는 읽기만</li>
+    <li><b>무엇까지 보이는가</b> 필요한 폴더만</li>
+  </ul>
+  <notes>
+  [1분]
+  - 인터넷에서 찾은 MCP 서버를 회사 PC에 바로 연결하면, 모르는 사람의 프로그램을 설치한 것과 같습니다.
+  - 우리 문서 서버는 읽기만 합니다. 그런데 대외비 폴더까지 보입니다. 이 구멍은 실습 5에서 막습니다. 힌트만 주고 넘어갑니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="lab" min="6" title="실습 2. 사내 문서 시스템 연결" lab="2-1 2-2">
+  <div class="two">
+    <div class="steps">
+      <p><b>2-1</b>무엇이 꽂혀 있나 <code>uv run lab tools</code></p>
+      <p><b>2-2</b>설문 세는 도구 추가 <code>team/docs_server.py</code></p>
+      <p><b>볼 것</b>목록의 세 번째 줄이 내 도구</p>
+    </div>
+    {{shot: 2-2}}
+  </div>
+  <notes>
+  [6분] 2-1은 1분, 2-2는 5분.
+  - 가장 흔한 실수: 첫 줄 @server.tool()을 빼먹어 목록에 안 나옵니다.
+  - 끝난 사람에게: "설명 문장을 엉뚱하게 바꾸면 리서처가 이 도구를 쓸까요?" 바꿔 보고 되돌리게 합니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="lab" min="8" title="꽂기, 그리고 다른 앱에도 꽂기" lab="2-3 2-4">
+  <div class="two">
+    <div class="steps">
+      <p><b>2-3</b>리서처를 서버에 연결 <code>team/researcher.py</code></p>
+      <p><b>2-4</b>같은 서버를 Claude Code에도 연결</p>
+      <p><b>볼 것</b>답은 그대로, <em>센 사람</em>이 바뀜</p>
+    </div>
+    {{shot: 2-3 head 8}}
+  </div>
+  <notes>
+  [8분] 각 4분.
+  - 2-3: 화면에 survey_summary가 보이는지 확인하게 합니다. 답(72.5%)은 실습 1과 같습니다. 이제 누가 세었는지 확인할 수 있다는 점이 다릅니다.
+  - 2-4: Claude Code가 없는 사람은 강사 화면을 봅니다. 등록 명령은 실습서에서 복사합니다.
+  - 허용할지 묻는 화면이 나오면 짚습니다. "이것도 안전장치입니다."
+  - 줄일 때: 2-4를 강사 시연으로(약 3분 절약).
+  </notes>
+</slide>
+
+<slide part="2" kind="stamp" min="1">
+  <p class="line">콘센트 규격을 맞추면<br><em>한 번만 만들면</em> 됩니다.</p>
+  <notes>
+  [1분] 도장이 찍히면 휴식입니다.
+  - 질문: "여러분 팀에서 가장 먼저 콘센트에 꽂고 싶은 시스템은?" 한두 명만 듣습니다.
+  </notes>
+</slide>
+
+<slide part="2" kind="break" min="10" title="10분 쉽니다" timer="10">
+  <p class="line">돌아오면 <em>동료</em>를 만듭니다</p>
+  <notes>
+  [10분] 설치 문제를 해결하는 시간입니다.
+  - replay로 바꿔 준 사람의 키와 인터넷을 고칩니다.
+  - 실습 2를 못 끝낸 사람은 uv run lab goto 3을 실행하게 합니다.
+  - 모두에게 안내: 돌아오면 터미널 창을 하나 더 열어 uv run lab up을 켜 두세요.
+  </notes>
+</slide>

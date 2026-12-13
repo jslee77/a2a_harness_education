@@ -1,0 +1,34 @@
+{
+  "name": "리서처",
+  "description": "사내 문서를 찾아 읽고 사실과 출처를 정리합니다.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8101/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "main",
+      "name": "사내 자료 조사",
+      "description": "사내 문서를 찾아 읽고 사실과 출처를 정리합니다.",
+      "tags": [
+        "보고서"
+      ],
+      "examples": [
+        "재택근무 확대를 검토하는 데 필요한 사실을 정리해 주세요."
+      ]
+    }
+  ]
+}

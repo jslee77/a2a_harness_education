@@ -1,0 +1,39 @@
+업무를 시작합니다: job-1213-090626
+팀장 → researcher  협조전을 보냄
+  researcher  상태: SUBMITTED
+  researcher  상태: WORKING
+  researcher  도구 사용: list_docs 
+  researcher  도구 사용: read_doc {'name': 'cost.csv'}
+  researcher  도구 사용: read_doc {'name': 'hr-policy.md'}
+  researcher  도구 사용: read_doc {'name': 'minutes-2026-11.md'}
+  researcher  도구 사용: read_doc {'name': 'remote-work-cases.md'}
+  researcher  도구 사용: survey_summary 
+  researcher  결과물: # 재택근무 주 2일→3일 검토 보고서용 조사 메모
+  researcher  상태: COMPLETED
+팀장 → writer  협조전을 보냄
+  writer  상태: SUBMITTED
+  writer  상태: WORKING
+  writer  결과물: **재택근무 주 3일 확대 검토 보고서**
+  writer  상태: COMPLETED
+팀장 → reviewer  협조전을 보냄
+  reviewer  상태: SUBMITTED
+  reviewer  상태: WORKING
+  reviewer  상태: COMPLETED
+  검수: 승인
+────────────────────────────────────────────────────────────────────────────────────────
+**재택근무 주 3일 확대 검토 보고서**
+
+결론: 주 3일 확대는 3개월 시범 운영으로 먼저 검증하는 방안을 권고합니다.
+
+- 설문 응답률은 72.5%(87/120명)로 규정 기준 70%를 넘습니다. 회의록의 87%는 응답자 수를 옮겨 적은 오기입니다. [출처: survey.csv 원본 집계]
+- 주 3일 이상 희망자는 31명으로 응답자의 약 35.6%입니다. [출처: survey.csv 원본 집계]
+- 월 비용은 5,510만 원에서 5,080만 원으로 430만 원 줄지만, 한 개 층 일부를 반납한다는 전제입니다. [출처: cost.csv]
+- 라마바물산은 주 3일 전환 후 월평균 자발적 퇴사가 4명에서 3명으로 줄었습니다. [출처: remote-work-cases.md]
+- 라마바물산은 신입 교육이 8주에서 10주로 늘었고, 사아자테크는 4개월 만에 협업 지연으로 주 2일로 복귀했습니다. [출처: remote-work-cases.md]
+- 영업팀장은 거래처 방문 때문에 반대했고, 생산관리팀장은 현장 담당자와의 형평성 불만을 제기했습니다. [출처: minutes-2026-11.md]
+- 부서별 희망 분포, 재택 제외 인원, 화요일 공통 출근 유지 여부, 생산성 지표는 확인하지 못했습니다.
+- 3개월 시범 운영 후 대표이사 결재가 필요하며, 시범 운영 착수 여부를 결정해야 합니다. [출처: hr-policy.md]
+- 통신비 지원을 월 3만 원에서 4만 5천 원으로 올리고 임차료를 반납할지, 현장 담당자 형평성 대책을 어떻게 할지도 결정해야 합니다. [출처: cost.csv]
+────────────────────────────────────────────────────────────────────────────────────────
+생각한 횟수: 4   사용한 토큰: 10,459   응답 종류: 녹화된 모델 응답
+상태: 저장 완료   업무 번호: job-1213-090626

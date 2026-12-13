@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-haiku-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "# 재택근무 주 2일→3일 검토 보고서\n\n결론: 응답률 기준은 충족했으나 주 3일 희망자가 25.8%[출처: survey_summary]에 그치고 비용 절감 전제도 미확인이므로, 3개월 시범 운영으로 수요와 비용을 먼저 검증한 뒤 단계적 추진을 권고합니다.\n\n- 변경에는 응답률 70% 이상과 3개월 시범 운영 후 대표이사 결재가 필요합니다. [출처: hr-policy.md]\n- 응답률은 72.5%(87명/120명)로 기준을 넘습니다. 회의록의 87%는 응답자 수를 잘못 옮긴 것으로 보입니다. [출처: survey_summary, minutes-2026-11.md]\n- 주 3일 이상 희망자는 31명으로, 응답자의 35.6%, 전체의 25.8%입니다. [출처: survey_summary]\n- 월 비용은 5,510만 원에서 5,080만 원으로 430만 원 줄지만, 임차료 700만 원 절감이 빠지면 순비용은 270만 원 늘어납니다. [출처: cost.csv]\n- 임차료 절감은 한 개 층 일부 반납을 전제로 하나, 반납 여부는 확인되지 않았습니다. [출처: cost.csv]\n- 재택 통신비 지원은 1인당 월 3만 원에서 4만 5천 원으로 오릅니다. [출처: cost.csv]\n- 반대: 영업팀은 거래처 방문 일정 때문에 주 3일이 부담된다고 밝혔습니다. [출처: minutes-2026-11.md]\n- 찬성: 개발팀은 채용 경쟁력을 위해 주 3일이 필요하다고 밝혔으나, 관련 채용 지표는 확인되지 않았습니다. [출처: minutes-2026-11.md]\n- 위험: 생산관리 현장 담당자는 대상에서 제외되어 형평성 불만이 있습니다. [출처: hr-policy.md, minutes-2026-11.md]\n- 미확인: 화요일 공통 출근일과 영업 방문 일정의 충돌 정도, 부서별 희망 일수 분포는 확인되지 않았습니다.\n- 결정 필요: 시범 운영 대상 범위, 층 반납 여부 확인, 현장 담당자 처우 보완안, 시범 운영 평가 기준을 정해야 합니다.",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2751
+        },
+        "cache_creation_input_tokens": 2751,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2751
+            },
+            "cache_creation_input_tokens": 2751,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 2337,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 2337,
+        "output_tokens_details": {
+          "thinking_tokens": 1460
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

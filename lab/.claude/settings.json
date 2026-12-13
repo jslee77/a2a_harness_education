@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(uv run lab check:*)", "Bash(uv run lab tools)", "Bash(uv run lab doctor)"],
+    "deny": ["Read(./.env)", "Edit(./.env)", "Read(./steps/**)", "Edit(./steps/**)", "Read(./data/confidential/**)"]
+  }
+}

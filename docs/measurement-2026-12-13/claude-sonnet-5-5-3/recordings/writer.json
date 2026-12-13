@@ -1,0 +1,45 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "text": "# 재택근무 주 3일 확대 검토\n\n주 3일 확대는 비용 절감과 채용·퇴사 면에서 유리하나, 형평성과 협업 위험이 있어 3개월 시범 운영 후 결재하는 방안을 권고합니다.\n\n- 설문 응답률은 72.5%(87/120명)로 인사규정 기준 70%를 넘습니다. [출처: survey.csv, hr-policy.md]\n- 주 3일 이상 희망자는 31명으로 응답자의 약 35.6%입니다. [출처: survey.csv]\n- 월 비용은 주 3일 5,080만원으로 주 2일 5,510만원보다 430만원 적습니다. [출처: cost.csv]\n- 라마바물산은 주 3일 전환 후 월평균 자발적 퇴사가 4명에서 3명으로 줄었습니다. [출처: remote-work-cases.md]\n- 영업팀장은 거래처 방문 일정 때문에 주 3일이 부담스럽다고 했습니다. [출처: minutes-2026-11.md]\n- 생산관리 현장 담당자는 대상이 아니어서 형평성 불만이 있고, 보완책과 대상 인원은 확인하지 못했습니다. [출처: minutes-2026-11.md]\n- 사아자테크는 4개월 운영 후 협업 지연으로 주 2일로 되돌렸고, 라마바물산은 신입 교육이 8주에서 10주로 늘었습니다. [출처: remote-work-cases.md]\n- 절감액 430만원은 한 개 층 일부 반납을 전제로 하며, 반납 면적과 재계약 조건은 확인하지 못했습니다. [출처: cost.csv]\n- 주 3일 시행 시 생산성 변화는 확인하지 못했습니다.\n- 3개월 시범 운영 후 대표이사 결재 절차로 진행할지 결정이 필요합니다. [출처: hr-policy.md]\n- 시범 운영 전 형평성 보완책과 사무실 반납 조건을 확인할지 결정이 필요합니다.",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2060
+        },
+        "cache_creation_input_tokens": 2060,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2060
+            },
+            "cache_creation_input_tokens": 2060,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 739,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 739,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

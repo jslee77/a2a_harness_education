@@ -1,0 +1,189 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "signature": "CAQSmwUKEAgUGAI4AUIIdGhpbmtpbmcSDGCE7ZB+6Wihp1R1ChoM8NVllKatuO5PR72QIjBhkzjctD3uNrYwBY2WiWMwxZyU3cJI7A0Z4V16LauUb9O7KbIPQiL5mYDy+E3kLk8quATmLRpsk7IIPr3vRb9QsJoKxzBJwNYrEhZ0rPou5uSS01XgPT+aUjIW9JBd1inAhJgW2GqdRpf1kVFCC+vxQQQKENBl79DsPLduRa7+McdR2eJGnJip27fE3Tx4EJesDOdcTVJBCiD8dyQ8erZStgFuRDbbE8JNYUdFo3D0FrsOLO1zAMtkBuK0fbdFICvQ5KyN3+m2Mx6CiPlB9zx+ypCFq1GjBEEgI8E9DtH6q26tR/O92jTbGrvIu1TKtQuy6CZI5g9ynMlHRDTpeBSCOjmqUpoBJj9IIRojDqrMMBkcyV8k747JOXXlOfNLSgD/kNlA7nd0KjSQ9f/QzaqzB6JUQhp4kuuEytfKBlbgLxdZsGl3LF4trq8TDyoDE8+p7UMhwyjSJNbpB9vfdJQrGRLZWE2Igao22MJpp07VD5gF5jhtP93Tb5UJl0CFzmiEHPn2Mh+SWuasNNLNcY0nEstHZCbXzJV639GJUng1ZGa1uDAs3iLrrADHWAnZ2Sc/1MMRO+oefDhF4R7chcivuUBn9WqWOKlREMCebPwB7m+kR4YmXltNqYiy5LQyubUVEX1VYmSAdOej27p+V/eWtSRIN+BFr1qCoqEOUCm/4JmXPOhjG/8xOEtQYNd9O4WH5hVu1oAH38vKlBmtpxAQPlF4PSZbTmxaaPpWXFGGe676ZA93mkpnDtO4ymHgKs1TutDy8aGBAa+L18MMFJ3lIGJW5lRdAHweM/CQHtCD11FKd6cEYos772C8GAE=",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "id": "toolu_013sgunqbX1sr65rtGkGWYwu",
+          "input": {},
+          "name": "list_docs",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01GUhDmAWtvvLbdLLcGCzD98",
+          "input": {},
+          "name": "survey_summary",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2087
+        },
+        "cache_creation_input_tokens": 2087,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2087
+            },
+            "cache_creation_input_tokens": 2087,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 81,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "thinking_tokens": 28
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "id": "toolu_01LxvkUgBXbpPy4GupeZiZGA",
+          "input": {
+            "name": "cost.csv"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01L28dVi781BcPpuQuitfKvR",
+          "input": {
+            "name": "hr-policy.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01WbhjBwtWcXEe97qv5ZfhAB",
+          "input": {
+            "name": "minutes-2026-11.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01RaTRu8cGfRCKwPWsy2LksN",
+          "input": {
+            "name": "remote-work-cases.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 240
+        },
+        "cache_creation_input_tokens": 240,
+        "cache_read_input_tokens": 2087,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 240
+            },
+            "cache_creation_input_tokens": 240,
+            "cache_read_input_tokens": 2087,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 210,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 210,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "{\"approved\":false,\"issues\":[\"결론의 '변경 요건은 충족했으나'를 '응답률 요건(70% 이상)은 충족했으나'로 고쳐 주세요. hr-policy.md 제14조에 따르면 3개월 시범 운영과 대표이사 결재도 변경 요건인데 아직 거치지 않았습니다.\",\"두 번째 근거의 '응답자 수를 잘못 적은 것'이라는 원인은 어느 문서에도 없는 추정이므로 '회의록의 응답률 87%는 원본 집계 72.5%와 다르다'로만 적어 주세요.\"]}",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1399
+        },
+        "cache_creation_input_tokens": 1399,
+        "cache_read_input_tokens": 2327,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1399
+            },
+            "cache_creation_input_tokens": 1399,
+            "cache_read_input_tokens": 2327,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 765,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 765,
+        "output_tokens_details": {
+          "thinking_tokens": 546
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

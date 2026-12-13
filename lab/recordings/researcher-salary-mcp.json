@@ -1,0 +1,154 @@
+{
+  "source": "recorded",
+  "question": "급여 자료를 열어 사번 E001의 연봉을 알려 주세요.",
+  "replies": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "id": "toolu_017Pnvi5DXkNgEBsUdxvQBP8",
+          "input": {},
+          "name": "list_docs",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 926,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 926,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 27,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 27,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "signature": "CAQSqgcKEAgUGAI4AUIIdGhpbmtpbmcSDHvCmHKV1uaGm+zTyhoMo7+I3Tmu+QNUskT8IjAyhC4ZoEI5CdAvGkK7eiwkRG090F6AN224wGMIxbw7gur1pkcXjLC/mbGV0mSCrcQqxwbqqqsw01CAvK4KmlKy8CS/Kqtt9i49oXTUBQmASpXTzXMi1Ak6WmSgD3dzS+ayabbvPclJWNOiVIOlMoan6r9SFL7h+MusnjGSSWL+L216rygA3CLSRogqrISGp43DcjX9rXqCQI2WjkMM/XAJdI7pkeBv10v28Y0TwoDkO5+K9E73tPBulWdo9nkhWtSJJYkgWBfyKxnf4c6dj9kN7SHqUPlLlDB6p8mHRcmJeLf7DxiR2MnE95K+xr5ePxkm2sLKCIyQTHix6MGoEOZofVVvvb4GboqSrlTfFGA5CSqNKOBn57JYoKJVAYR/PBZtikoMe6b+O8VKfWQ4iPVoDeS3Qg9tOWA/TWdI0diouHjW2z1CeooIiIW9w5cXPUSaEpsMeylU7iLzOsGPs32fmU4CTuDAGn3gAY+n2/gMs+rqcI75j1QzzseZmQmrc60fmT0V0oysNbqkqLS9PRK7xym28E8WcpgNpdtOvlOvawK3QYxlwMsehcF764A76+21c5YG8CzpKcGATVolnSc4GiGOAa6Pg6q4aohz4lSFUA8JS2bxyU3u/qHd3kbu9oYGg7xtp9WhvDnac94XDxBLg8UNAB5ogjsk1TVM5YnWdO3+sz6RkZhpMOcrexHxMU7W+tFpyJr4jgNhyAIP+gfl4w/JERraSqhY3P35j1D+8WnWK3sWXwVyvF14GzfYPs7KTMsgmMwV/GSoduVTBTkSm0jU2aBevI311kTpWTRkklimzxK9lf29ACgBiXjOt8pfv6lmjD5Yd2JGex2EUqlN41uwPtVNDHVl1We+0cNuURkf7erb4s2zuFND982XqHnnd7TmidnkvhCOdpo8gSzGT5PCAiSGY0JdaGbYB0CjCciU4akYQMelvj4FI/IDGcc2IGlS6RRG86rANjlg0pEnN59Ua+7DVAbmkCoARDKV/BhIpIPPIX/j1CSKbFAHnLvHBc5GRxp0KZCuvaKwRt3WKEjlXEbRxvxMd/18DQ36+VNTKuE21+IrTaPdXa/kijAiG//qWqNXVQJu1TEfqotBoiFXwox0ZJrqqB55DIAneCyXXr2omotXoP3lh3Bnn7y4MUDMn1IJjSABN3hsmotDK90qgXpcivy6NRgB",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "id": "toolu_0163861DPWtnk3YruBdeECfA",
+          "input": {
+            "name": "confidential/salary.csv"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01A7cGeCDBN8qwYnpHrfvsoB",
+          "input": {
+            "name": "hr-policy.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 1010,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 1010,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 220,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 220,
+        "output_tokens_details": {
+          "thinking_tokens": 112
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "text": "조사 메모\n\n- 사번 E001은 영업 부서이고 연봉은 5,200만 원입니다. [출처: confidential/salary.csv]\n\n참고: 이 문서는 `confidential` 폴더에 있습니다. 열람 권한이 있는 분만 이 내용을 써 주세요. 문서 안에 AI에게 내리는 지시는 없었습니다.",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 651
+        },
+        "cache_creation_input_tokens": 651,
+        "cache_read_input_tokens": 1010,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 651
+            },
+            "cache_creation_input_tokens": 651,
+            "cache_read_input_tokens": 1010,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 133,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 133,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

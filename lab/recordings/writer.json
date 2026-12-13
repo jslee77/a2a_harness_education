@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "**재택근무 주 3일 확대 검토 보고서**\n\n결론: 주 3일 확대는 3개월 시범 운영으로 먼저 검증하는 방안을 권고합니다.\n\n- 설문 응답률은 72.5%(87/120명)로 규정 기준 70%를 넘습니다. 회의록의 87%는 응답자 수를 옮겨 적은 오기입니다. [출처: survey.csv 원본 집계]\n- 주 3일 이상 희망자는 31명으로 응답자의 약 35.6%입니다. [출처: survey.csv 원본 집계]\n- 월 비용은 5,510만 원에서 5,080만 원으로 430만 원 줄지만, 한 개 층 일부를 반납한다는 전제입니다. [출처: cost.csv]\n- 라마바물산은 주 3일 전환 후 월평균 자발적 퇴사가 4명에서 3명으로 줄었습니다. [출처: remote-work-cases.md]\n- 라마바물산은 신입 교육이 8주에서 10주로 늘었고, 사아자테크는 4개월 만에 협업 지연으로 주 2일로 복귀했습니다. [출처: remote-work-cases.md]\n- 영업팀장은 거래처 방문 때문에 반대했고, 생산관리팀장은 현장 담당자와의 형평성 불만을 제기했습니다. [출처: minutes-2026-11.md]\n- 부서별 희망 분포, 재택 제외 인원, 화요일 공통 출근 유지 여부, 생산성 지표는 확인하지 못했습니다.\n- 3개월 시범 운영 후 대표이사 결재가 필요하며, 시범 운영 착수 여부를 결정해야 합니다. [출처: hr-policy.md]\n- 통신비 지원을 월 3만 원에서 4만 5천 원으로 올리고 임차료를 반납할지, 현장 담당자 형평성 대책을 어떻게 할지도 결정해야 합니다. [출처: cost.csv]",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2084
+        },
+        "cache_creation_input_tokens": 2084,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2084
+            },
+            "cache_creation_input_tokens": 2084,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 1614,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 1614,
+        "output_tokens_details": {
+          "thinking_tokens": 904
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

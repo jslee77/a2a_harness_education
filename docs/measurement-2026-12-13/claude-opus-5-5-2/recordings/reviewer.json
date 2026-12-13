@@ -1,0 +1,189 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "signature": "CAQS5wQKEAgUGAI4AUIIdGhpbmtpbmcSDMMlfkgxtV6jRIOfYhoM5eI1sgpU4RlDDaQiIjA9F5i89Xuz9EB/5N2ogywX8J2sXSMxH7+TY4CkhhaPfGdxRQpFb9efptaLSU04/okqhASXsmGyQstmzcI7EyAICmytyuXLAEtx9Kz1eNW3DqYhY4sJtZQPWJV6XF6PudKOWORwKx50aE4uQ6DmsE8eiEOFNO15bf6SyoYU+H24SnxVk+vcPXp2eCeCdW55HkwyZLwwfxJ9mzVSSws0JY9TEhaN8oE3OQHya3acDTpT+QIJbsYvJweaIfq3reK7+LK9KJ09j5OsW34id6nF+qq9H1tI8/K4cUrufKB8jgkEOHJZ9OThTd5sb4D5cYIgDWFl4F05Vf5WXnjxsIel5PpNqKKzEf+EFP3pXT9/2qYeNXSsLONg34HSLCn9GYLAUG4dxHrVIkfZtdkQRL1TYo3HPotVdjNEjk3Fq0SM6uxiBU+hwzYUiA7CqTT6kG597C2bJyM1Q199ngG8T1wwFUD7SVMQ00aMe4xviBRdTp42HLap53YPUpEriZHHpm2K3ZTakd843tMmoFQbLhd2guUETya3vgGGGfWrT4Xol9B6gzsYyDaScPQVeCYTkZOUImiOslKLwIOCr+fa5SKdqxs+y50SXlSFqFFLiGpFz/3TD7UFXmEEXsYU3vSdhs+F2Ay8GFw4Hs8lTshdTj33Pci23G0MfB/n8qklUJX9U1v8OiuS4uxzwcLbt2vrHEqq/1DeCTzklrD7G5NWfIaus4VyKsIghQ/B9h81AM4us3sX1NBZDptysTsYAQ==",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "id": "toolu_011b9ad2aspoAsCNRvQLg6Aq",
+          "input": {},
+          "name": "list_docs",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01Vhmu8Fos5pghDQq1UNEvvM",
+          "input": {},
+          "name": "survey_summary",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1983
+        },
+        "cache_creation_input_tokens": 1983,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1983
+            },
+            "cache_creation_input_tokens": 1983,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 64,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 64,
+        "output_tokens_details": {
+          "thinking_tokens": 11
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "tool_use",
+      "content": [
+        {
+          "id": "toolu_011725cXEbMskU33VHhLbeLV",
+          "input": {
+            "name": "hr-policy.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_0133SNvVHDEBmvVD5uz4Nd9A",
+          "input": {
+            "name": "cost.csv"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_01BDWC9ZadB1Bs9y4C9vuwRg",
+          "input": {
+            "name": "minutes-2026-11.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "id": "toolu_014ZkW9eRbAc1BLqeNJ1KcPX",
+          "input": {
+            "name": "remote-work-cases.md"
+          },
+          "name": "read_doc",
+          "type": "tool_use",
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 223
+        },
+        "cache_creation_input_tokens": 223,
+        "cache_read_input_tokens": 1983,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 223
+            },
+            "cache_creation_input_tokens": 223,
+            "cache_read_input_tokens": 1983,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 210,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 210,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "CAQSmQ4KEAgUGAI4AUIIdGhpbmtpbmcSDOKTqB5li1mPatw19hoMhgY/838UABnR7l6JIjAuQRCmLyOgwzmIm0sRQv41s0dKlCKmgV/VkJUd9QTlTXt4CWuhlo9+8pEoZbNCVAIqtg3m+Q9zL9IN+NA08aaJTqQbodea5rdUQXXSMm0E8ABtpPH+0yrooclOG2qsVTwbOEWszfGNqyjZYXh37shGyzFxAgdyH5jHdFAocqpcNXIMcGDZ9UxsWn+lNDFJdwcCuIPyqc2suhhw63XXZk8Qd6HzM37VOHnCnM8pOh2bvkHVVepmWVR+Y6Qb6sLfOajG2qFa8SXElJ/gUjVgpw9XRyUTIqmCUQHKAmeN6nSEKjH0N/TshK4UgraMaZ3uthiJc35kyThwp3oDqggO8o9vM8+56iIBBuurWpCHZWqqPuRAu/Ol2Ji3GfhE4Rg/vPu9o8/tvpGktCzteZfOdRgw/wV/isKMOjxfu/XCs83dlXZAW+0hSQrQ3xMf8QkwICNZtUDAD2WYA99VmP0U4wyThAO5FV1p39sI/pXJpFydgQzU3Y2L5MjzvnhytoT9fVhEjpl4/6hDJDFkxKR2zYj/liBq7x3aot7ofZznJ4KC/7LSGo5nXrz3+gNog/f+34vKgQWK18QOE5qqkNNuOM4yf3TyNe/PRGdoqzuRvj7bK52t5Bnn40F58IE/TXMl1vF8WctaaYgSIXcQCVXIoU4TNghKoe6n2dDpRicxPTGgCsfjFJuw+ZwnFct9h7wdPDUTm0mF5zZM6XB9VlmmPjMSpfZ6r8W2Ltqutk7XDdFGE6RBGpoWU946YE9WtXQrBk/8B+cOqtNsr/nh6m5chHzY/oCQb119mGJKbsToLy8srXW8J/DCRDphvCs88yVETbGZIcl2/XgzojoFBqgQ+EB+x9nw5/VdpgcSFJ3AbeEbprM4ZIYQET0fpz3Y3RCLmTb0L9lhMuk8vPw1HqkL/veB5RLGm04OENrVglPtmvG0NlNZE+Xd61H+adzKqnE/csgQ+wlGXyOnduOSR/zFuWc5I+zL17MK8gcX83u5nW79nLdXisD1IIitLAytCZkpVU/vA69a2hYOqJCJXGQJGe3Z4jc1uG7TyCjDj1F0zdU2CMNqHo4w47yZEk78hkp8fPzc4r88gw87egUhb3yu7AUntGPrWeFFfXVH4UMq2F3qXqqoLWkt9Vz567osM56pTlimTl8bQZFiQaWJqPeUqJbjgaxw1zg6UpucxcRvrmS3u3zl7tk8PUBCBAw3apB6GqbyAxZ4Q8NeqDL5/YkSucuPdpwOlGuYQl7RDbwdMnaxhzbH3VfSCyzyo8rxdTLAIqvOh+EhHBD45OYk3/jEKPt0cKJ5BiEov3f6I/osWvDMeyq0S56iRExvXK96goT/hOBaveorMCa0pYDOVNmRCu4ZWgZLGXhMA9r3UX6TtyrjMMMtN7xXyIB+a599ouo+8siQU6nZwiXqpflyb36SPpOZm8SVNd5G9578m9oe0uWI84kRQWk99nxg3OWSP2cCfBE2Cpuw9N5DL00WSX0t8yVeW6FxdGBqZO2M7cqNosoQ0/iZ42LREkdPPzHXRnNJ1Sn2g2CWN6VrLzUR92wwPwkeUqaTr/l8eOXv9ptRFfVPCa3PYudaNWjrSlOyjntN9JzUM0h4sgKOI6yktl0ibv5U6+KBNglaswa4H217AMvWA4SClYLCsUPVn4c5fbyPrLiDgx9YVhwujaMj8c0QpryfSthU4xFA0HEXMqHgyZ7No1nOjz3cjcnslh3XJH0LrHQJhv1Zr6m4kCVOdTfhq9MeaqmQwmYRFfL0FYfLcAsckyvJHpXnzpDCH9SmatY3SrRfMq5nKlBFq4W6ql1jLWouJtVkoxZbZ3bogw8wcAcdRdwabkbkpg2BqAi7nxrLK4IbPybAKdxFqmY1z29imGFKPLtoLhIlNb1750wKZK0qlWFQ5vo6wVDAt3j9OKfiJWtglHrNSBx26TE5CO16g7yHT0fL6328hDDD6+jTqWLsJ1Bq+PCwGwysFPOSPG4ARB1tOPy6G9D8i7udjqRMZO2p1HyoAzsO8jSIHOOqlORAw5Atd2h93My4Da8q/zh5Xhn6P1Fy+fuk1gkbNfoUohIgfQ0UfOt2CTd3/AITTYvL1rkDbDSrKSN5EzJonB3IYBiUf5HcCCU1QwoQZs3fWWKZpDMX2JR3FHxPf8d1ALOYclsWJ0bBfH/vb/nMUoN0virypSj9bVtqDbLrq+2jXTVnJq1H9GUrRbI32kmQPl8kx3LnEq5WzrKA+/cSNTXfpO95YzGmRalJi8qeS+wpuKlHMkocyvF33WJZTXyKc5pj0lYagAo7GAZMKY3k/XcMnREXUZ5vjEhWRvkquXAQFxD35uVr+2h9RYcaJ0qwulNZ7tB93JQjC8IQbBgB",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "{\"approved\": false, \"issues\": [\"'개발팀장은 채용 경쟁력을 위해 주 3일이 필요하다고 함' 항목에는 숫자(주 3일)가 들어 있지만 출처가 없으니, 끝에 [출처: minutes-2026-11.md]를 붙여 주세요.\"]}",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1399
+        },
+        "cache_creation_input_tokens": 1399,
+        "cache_read_input_tokens": 2206,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1399
+            },
+            "cache_creation_input_tokens": 1399,
+            "cache_read_input_tokens": 2206,
+            "input_tokens": 2,
+            "model": null,
+            "output_tokens": 550,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 550,
+        "output_tokens_details": {
+          "thinking_tokens": 436
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

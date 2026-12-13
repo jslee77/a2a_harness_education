@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보고서 팀 관제판</title>
+<link rel="stylesheet" href="/page/board.css">
+<link rel="icon" href="data:,">
+<script src="/page/board.js" defer></script>
+</head>
+<body>
+<main class="sheet">
+  <header class="head">
+    <div class="title">
+      <h1>업무 협조 기록부</h1>
+      <p class="job">
+        <label for="jobs">업무 번호</label>
+        <select id="jobs"></select>
+        <span id="source" class="source"></span>
+      </p>
+    </div>
+    <ol id="stamps" class="stamps" aria-label="결재란"></ol>
+  </header>
+
+  <p id="problem" class="problem" role="alert" hidden></p>
+
+  <section class="flow" aria-labelledby="flow-title">
+    <h2 id="flow-title" class="sr">일이 오간 순서</h2>
+    <div class="lanes" aria-hidden="true">
+      <span>팀장</span><span>리서처</span><span>작성자</span><span>검수자</span>
+    </div>
+    <ol id="events" class="events"></ol>
+    <div id="empty" class="empty">
+      <p>아직 맡긴 일이 없습니다.</p>
+      <p>새 창에서 <code>uv run lab run</code>을 실행하면 여기에 기록됩니다.</p>
+    </div>
+  </section>
+
+  <aside class="side">
+    <section aria-labelledby="guard-title">
+      <h2 id="guard-title">안전장치</h2>
+      <dl id="guards" class="guards"></dl>
+    </section>
+    <section class="paper" aria-labelledby="detail-title">
+      <h2 id="detail-title">첨부</h2>
+      <pre id="detail" tabindex="0">왼쪽 기록을 누르면 오간 내용을 볼 수 있습니다.</pre>
+      <div id="sign" class="sign" hidden>
+        <p>사람의 결재를 기다리고 있습니다.</p>
+        <button id="approve" type="button">결재하고 저장</button>
+      </div>
+      <p id="notice" class="notice" role="status"></p>
+    </section>
+  </aside>
+</main>
+</body>
+</html>

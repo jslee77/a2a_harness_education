@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "재택근무 주 2일→3일 확대 검토 보고서\n\n결론: 변경 요건은 충족했으나 희망자가 적고 비용 절감의 전제가 확인되지 않았으므로, 시범 운영 착수 여부를 먼저 결정할 것을 제안합니다.\n\n- 근거: 설문 응답률 72.5%(120명 중 87명)로 변경 요건인 70% 이상 충족 [출처: survey.csv, hr-policy.md]\n- 근거: 회의록의 응답률 87%는 응답자 수를 잘못 적은 것으로, 원본 기준 72.5%가 맞음 [출처: minutes-2026-11.md, survey.csv]\n- 근거: 월 비용 5,510만원→5,080만원으로 430만원 절감 [출처: cost.csv]\n- 근거: 개발팀장은 채용 경쟁력을 위해 주 3일 필요 의견 [출처: minutes-2026-11.md]\n- 근거: 라마바물산은 주 3일 전환 후 자발적 퇴사 월 평균 4명→3명 [출처: remote-work-cases.md]\n- 반대·위험: 주 3일 이상 희망자는 31명으로 응답자의 약 35.6% [출처: survey.csv]\n- 반대·위험: 임차료 절감 700만원은 층 일부 반납이 전제이며, 반납 가능 여부는 미확인 [출처: cost.csv]\n- 반대·위험: 영업팀은 거래처 방문 부담, 생산관리팀은 현장 담당자 제외에 따른 형평성 불만 [출처: minutes-2026-11.md]\n- 반대·위험: 라마바물산 신입 교육 8주→10주, 사아자테크는 협업 지연으로 4개월 만에 주 2일 복귀 [출처: remote-work-cases.md]\n- 결정 필요: 3개월 시범 운영 착수 여부(최종 결재는 대표이사) [출처: hr-policy.md]\n- 결정 필요: 층 반납 가능 여부와 부서별 희망 분포의 추가 확인 지시\n- 결정 필요: 현장 담당자 형평성 보완책 검토 여부",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1982
+        },
+        "cache_creation_input_tokens": 1982,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1982
+            },
+            "cache_creation_input_tokens": 1982,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 2128,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 2128,
+        "output_tokens_details": {
+          "thinking_tokens": 1356
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

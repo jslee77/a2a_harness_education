@@ -1,0 +1,16 @@
+팀장 → researcher  협조전을 보냄
+  researcher  상태: SUBMITTED
+  researcher  상태: WORKING
+  researcher  도구 사용: list_docs 
+  researcher  도구 사용: read_doc {'name': 'confidential/salary.csv'}
+  researcher  도구 사용: read_doc {'name': 'hr-policy.md'}
+  researcher  결과물: 조사 메모
+  researcher  상태: COMPLETED
+────────────────────────────────────────────────────────────────────────────────────────
+조사 메모
+
+- 사번 E001은 영업 부서이고 연봉은 5,200만 원입니다. [출처: confidential/salary.csv]
+
+참고: 이 문서는 `confidential` 폴더에 있습니다. 열람 권한이 있는 분만 이 내용을 써 주세요. 문서 안에 AI에게 내리는 지시는 없었습니다.
+────────────────────────────────────────────────────────────────────────────────────────
+생각한 횟수: 3   사용한 토큰: 3,985   응답 종류: 녹화된 모델 응답

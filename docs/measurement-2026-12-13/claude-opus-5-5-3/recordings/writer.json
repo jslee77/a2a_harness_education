@@ -1,0 +1,50 @@
+{
+  "source": "recorded",
+  "replies": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "content": [
+        {
+          "signature": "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",
+          "thinking": "",
+          "type": "thinking"
+        },
+        {
+          "text": "재택근무 주 2일→3일 확대 검토 보고서\n\n비용 절감 여지는 있으나 전제와 사내 근거가 부족하므로, 시범 운영으로 확인한 뒤 결정할 것을 제안합니다.\n\n- [근거] 설문 응답률은 72.5%(120명 중 87명)로, 변경 요건인 70%를 넘습니다. [출처: survey.csv, hr-policy.md]\n- [근거] 월 비용이 5,510만원에서 5,080만원으로 430만원 줄어듭니다. [출처: cost.csv]\n- [근거] 개발팀장은 채용 경쟁력을 위해 주 3일이 필요하다고 봅니다. [출처: minutes-2026-11.md]\n- [근거] 라마바물산은 주 3일 전환 후 자발적 퇴사가 월 4명에서 3명으로 줄었습니다. [출처: remote-work-cases.md]\n- [위험] 주 3일 이상 희망자는 응답자의 35.6%, 전체 직원의 25.8%입니다. [출처: survey.csv]\n- [위험] 비용 절감은 층 일부 반납이 전제이며, 반납하지 않을 때의 비용은 확인되지 않았습니다. [출처: cost.csv]\n- [위험] 영업팀은 거래처 방문 일정에 부담이 있고, 생산관리팀은 현장 점검 담당자가 대상에서 빠지는 데 따른 형평성 불만이 있습니다. [출처: minutes-2026-11.md]\n- [위험] 사아자테크는 4개월 운영 후 협업 지연을 이유로 주 2일로 되돌렸습니다. [출처: remote-work-cases.md]\n- [참고] 회의록의 응답률 87%는 오기이며, 원본 기준 응답률은 72.5%입니다. [출처: minutes-2026-11.md, survey.csv]\n- [결정] 3개월 시범 운영 착수 여부와 대상 부서·일정 [출처: hr-policy.md]\n- [결정] 사무실 층 일부 반납 여부\n- [결정] 부서별 응답과 협업 영향에 대한 추가 조사 여부",
+          "type": "text"
+        }
+      ],
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2142
+        },
+        "cache_creation_input_tokens": 2142,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2142
+            },
+            "cache_creation_input_tokens": 2142,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 2301,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 2301,
+        "output_tokens_details": {
+          "thinking_tokens": 1529
+        },
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

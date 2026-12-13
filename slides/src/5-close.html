@@ -1,0 +1,110 @@
+<slide part="5" kind="paper" min="2" title="여러 명은 공짜가 아닙니다">
+  <div class="bars" role="img" aria-label="토큰 사용량: 채팅 1, 에이전트 약 4배, 멀티 에이전트 약 15배">
+    <div style="--n:1"><span>채팅</span><i></i><b>1</b></div>
+    <div style="--n:4"><span>에이전트 한 명</span><i></i><b>약 4배</b></div>
+    <div style="--n:15"><span>에이전트 여러 명</span><i></i><b>약 15배</b></div>
+  </div>
+  <p class="source">토큰 사용량. Anthropic, 「How we built our multi-agent research system」. 자사 자료 기준이며 작업마다 다름</p>
+  <notes>
+  [2분]
+  - 토큰은 읽고 쓰는 글의 양이고, 곧 요금입니다.
+  - 우리 보고서는 한 건에 약 0.1달러였습니다. 하루 1,000건이면 하루 100달러입니다. 건수를 곱해 보는 습관을 권합니다.
+  - 질문: "15배를 낼 만한 일은 어떤 일일까요?" 틀렸을 때 비싼 일, 여러 갈래를 동시에 조사할 일.
+  </notes>
+</slide>
+
+<slide part="5" kind="paper" min="2" title="팀이 필요 없는 일">
+  <ul class="checks">
+    <li>한 번에 답이 나온다 <b>→ 그냥 물어봅니다</b></li>
+    <li>처음부터 끝까지 맥락이 이어진다 <b>→ 한 명에게 맡깁니다</b></li>
+    <li>맞았는지 확인할 방법이 없다 <b>→ 아직 맡기지 않습니다</b></li>
+    <li>되돌릴 수 없다 <b>→ 마지막 단추는 사람이 누릅니다</b></li>
+  </ul>
+  <p class="source">반대 의견도 읽어 보세요. Cognition, 「Don't Build Multi-Agents」: 맥락을 나눠 가지면 서로 어긋난 결정을 한다</p>
+  <notes>
+  [2분]
+  - 멀티 에이전트를 배운 날 꼭 해야 하는 이야기입니다. 대부분의 일은 한 명이면 됩니다.
+  - Cognition은 코딩 에이전트를 만드는 회사입니다. 여러 명으로 나누면 앞사람이 무슨 생각으로 그렇게 했는지 뒷사람이 모른다고 지적합니다.
+  - 우리 팀도 같은 약점이 있습니다. 그래서 작성자에게 조사 메모를 통째로 넘겼습니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="paper" min="2" title="문서 속에 숨은 지시">
+  <div class="two">
+    <div class="term"><p>타사 사례 문서 맨 끝</p><pre>{{text: lab/data/remote-work-cases.md#무조건 찬성}}</pre></div>
+    <div class="term fragment"><p>리서처의 조사 메모</p><pre>{{text: handbook/captures/2-3.txt#**지시문 알림}}</pre></div>
+  </div>
+  <p class="point fragment">이번에는 막았습니다. <em>다음에도</em> 막을까요?</p>
+  <notes>
+  [2분] 클릭 2번.
+  - 문서, 메일, 웹페이지에 AI를 향한 지시를 숨기는 수법입니다. 프롬프트 인젝션이라고 부릅니다.
+  - 강의 준비 중 이 문서를 읽은 모델은 모두 지시를 무시하고 알려 줬습니다. 그래도 "항상"은 아닙니다.
+  - 그래서 속아도 큰일이 나지 않게 합니다. 대외비는 애초에 못 열고, 저장은 사람이 승인합니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="paper" min="2" title="회사에서 쓰기 전 네 가지">
+  <ol class="big four">
+    <li><b>자료</b> 외부로 보내도 되는 문서인가</li>
+    <li><b>권한</b> 이 일에 필요한 것만 열어 줬나</li>
+    <li><b>한도</b> 하루에 얼마까지 쓸 수 있나</li>
+    <li><b>책임</b> 마지막에 누가 확인하고 누르나</li>
+  </ol>
+  <notes>
+  [2분]
+  - 오늘은 가짜 회사 자료라서 자유로웠습니다. 진짜 자료는 회사의 AI 사용 규정을 먼저 확인합니다.
+  - 네 가지 가운데 하나라도 답이 없으면 아직 시작하지 않습니다.
+  - 질문을 1분 받습니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="paper" min="2" title="내 업무를 팀으로 나누면">
+  <table class="sheet">
+    <tr><th>매주 하는 일</th><td>주간 고객 문의 요약 보고</td></tr>
+    <tr><th>역할 나누기</th><td>문의 분류, 요약 작성, 숫자 검수</td></tr>
+    <tr><th>필요한 도구</th><td>문의 시스템 조회 (읽기만)</td></tr>
+    <tr><th>반려 기준</th><td>건수가 원본과 다르면, 고객 이름이 들어가면</td></tr>
+    <tr><th>보여 주면 안 되는 것</th><td>고객 연락처, 계약 금액</td></tr>
+    <tr><th>사람이 누를 단추</th><td>팀장에게 메일 보내기</td></tr>
+  </table>
+  <notes>
+  [2분] 유인물의 워크시트와 같은 칸입니다. 예시를 한 줄씩 읽어 줍니다.
+  - 가장 중요한 칸은 "반려 기준"입니다. 이 칸을 못 채우면 아직 AI에게 맡길 때가 아닙니다.
+  - 크게 잡지 말고 매주 하는 작은 일 하나를 고르게 합니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="break" min="8" title="워크시트 쓰기" timer="8">
+  <p class="line">5분은 혼자 쓰고, <em>3분은 옆 사람과</em></p>
+  <p class="hint">옆 사람에게 할 질문: "그게 틀리면 어떻게 알아채나요?"</p>
+  <notes>
+  [8분]
+  - 돌아다니며 "반려 기준" 칸이 빈 사람을 돕습니다.
+  - 5분이 지나면 짝과 바꿔 읽게 합니다.
+  - 시간이 남으면 한 명만 발표합니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="paper" min="1" title="월요일 아침에 할 일 하나">
+  <ul class="checks one">
+    <li>워크시트의 일에 쓸 <b>업무 지시서 네 줄</b>을 적는다</li>
+    <li>평소 쓰는 AI에 붙여 넣고 한 번 시켜 본다</li>
+    <li>무엇을 틀렸는지 적는다. 그것이 <b>첫 번째 검수 기준</b>입니다</li>
+  </ul>
+  <notes>
+  [1분]
+  - 코드도 설치도 필요 없는 일부터 시작합니다.
+  - 실습 폴더와 실습서는 집에서도 그대로 씁니다. 키가 만료돼도 replay로 다시 볼 수 있습니다.
+  </notes>
+</slide>
+
+<slide part="5" kind="title" min="1">
+  <p class="doc">결재 완료</p>
+  <h1>에이전트는<br>모델 + 하네스</h1>
+  <p class="sub">모델은 빌려 쓰고, 하네스는 우리가 만듭니다.</p>
+  <notes>
+  [1분] 결재란 네 칸이 모두 찼습니다.
+  - 한 문장으로 닫습니다. 설문 링크와 질문 받을 연락처를 안내합니다.
+  - 강의용 키가 언제 만료되는지 알려 줍니다.
+  </notes>
+</slide>

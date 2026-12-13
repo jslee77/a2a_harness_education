@@ -1,0 +1,70 @@
+<slide part="0" kind="title" min="0">
+  <p class="doc">문서번호 가나다-2026-001 &nbsp;·&nbsp; 보존 기한: 월요일 아침까지</p>
+  <h1>AI 팀에게<br>일 맡기기</h1>
+  <p class="sub">MCP · A2A · 하네스로 만드는 사내 보고서 팀</p>
+  <p class="foot">2시간 30분 · 코드를 몰라도 됩니다</p>
+  <notes>
+  [시작 전 화면] 수강생이 들어올 때 띄워 둡니다.
+  - 화이트보드에 실습 폴더 이름(report-team)과 실습서 여는 법을 적어 둡니다.
+  - 환경 점검(lab doctor)을 못 마친 사람을 찾아 먼저 도와줍니다.
+  - 내 컴퓨터에서 lab demo를 한 번 돌려 시연이 되는지 확인합니다.
+  </notes>
+</slide>
+
+<slide part="0" kind="paper" min="4" title="한 줄로 맡깁니다">
+  <div class="two wide-left">
+    <blockquote class="order">재택근무를 주 2일에서 3일로 늘릴지<br>1장짜리 검토 보고서를 만들어 주세요.</blockquote>
+    <div>
+      <h3>지금부터 볼 것</h3>
+      <ol class="big">
+        <li>누가 누구에게 일을 넘기나</li>
+        <li>누가 퇴짜를 놓나</li>
+        <li>마지막 단추는 누가 누르나</li>
+      </ol>
+    </div>
+  </div>
+  <notes>
+  [시연 4분] 인사보다 시연이 먼저입니다. 설명 없이 시작합니다.
+  - 첫째 창: uv run lab up (미리 켜 둡니다)
+  - 브라우저: 관제판 http://127.0.0.1:8000 을 화면 가득
+  - 둘째 창: uv run lab run
+  - 약 1분 걸립니다. 화살표가 생길 때마다 "리서처가 설문을 열었네요"처럼 중계합니다.
+  - 반려가 나오면 멈춰서 짚습니다. "방금 AI가 AI에게 퇴짜를 놨습니다."
+  - 반려 없이 끝나면: 이번엔 한 번에 통과했다고 말하고 다음 장의 사진으로 반려 장면을 보여 줍니다.
+  - 인터넷이 안 되면 .env의 LAB_MODE를 replay로 바꿉니다. 화면에 "녹화된 모델 응답"이라고 표시되는데, 숨기지 말고 녹화라고 말합니다.
+  </notes>
+</slide>
+
+<slide part="0" kind="paper" min="2" title="방금 본 장면">
+  <figure class="photo"><img src="{{img: board-reject.jpg}}" alt="관제판: 검수자가 보고서를 반려하고, 팀장이 작성자에게 수정을 맡기는 화면"></figure>
+  <ul class="trio">
+    <li><b>반려</b> 검수자가 원본과 대조해 돌려보냄</li>
+    <li><b>수정</b> 작성자가 지적 사항을 고침</li>
+    <li><b>결재</b> 사람이 승인해야 저장됨</li>
+  </ul>
+  <notes>
+  [2분]
+  - "오늘 이 팀을 여러분 손으로 만듭니다."
+  - 비용을 묻는 사람이 많습니다. 우리가 Sonnet 5.5로 3번 만들었을 때 평균 51초, 약 0.1달러였습니다. 3번뿐이라 대략적인 값이라고 함께 말합니다.
+  - 질문: "이 보고서, 바로 사장님께 올릴 수 있을까요?" 답은 받기만 하고 4부에서 다시 꺼냅니다.
+  </notes>
+</slide>
+
+<slide part="0" kind="paper" min="2" title="오늘의 지도">
+  <div class="equation">
+    <div><b>에이전트</b></div><i>=</i><div><b>모델</b><span>똑똑한 신입</span></div><i>+</i><div class="on"><b>하네스</b><span>일하게 만드는 환경</span></div>
+  </div>
+  <table class="plan">
+    <tr><th>1부</th><td><b>에이전트</b></td><td>혼자 일하는 신입</td><td>실습 1</td></tr>
+    <tr><th>2부</th><td><b>MCP</b></td><td>신입에게 <em>도구</em>를</td><td>실습 2</td></tr>
+    <tr><th>3부</th><td><b>A2A</b></td><td>신입에게 <em>동료</em>를</td><td>실습 3, 4</td></tr>
+    <tr><th>4부</th><td><b>하네스</b></td><td>여러분에게 <em>맡길 근거</em>를</td><td>실습 5</td></tr>
+  </table>
+  <notes>
+  [2분]
+  - 오늘 기억할 문장은 하나입니다. "에이전트는 모델 더하기 하네스."
+  - 하네스는 말에 씌우는 마구입니다. 힘센 말이 밭을 갈게 만드는 장비처럼, 똑똑한 모델이 우리 일을 하게 만드는 장비입니다.
+  - 오른쪽 위 결재란 네 칸이 부가 끝날 때마다 채워집니다. 지금 어디쯤인지 여기서 확인하라고 안내합니다.
+  - 휴식은 2부가 끝난 뒤 10분입니다.
+  </notes>
+</slide>
